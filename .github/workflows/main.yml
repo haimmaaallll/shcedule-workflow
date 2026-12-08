@@ -1,0 +1,13 @@
+name: schedule workflow
+
+on:
+  schedule:
+    - cron: '0 1 * * *'
+
+jobs:
+  run-script:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print Messege
+        run: echo 'Schedule workflow execute'
